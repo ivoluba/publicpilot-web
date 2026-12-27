@@ -62,7 +62,7 @@ a:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
 .who{background:var(--bg2)}
 .who .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);padding-block:104px;align-items:center}
 .ph{border:1px solid var(--line);border-radius:16px;padding:12px}
-.ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.ph img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:10px}
 .ph figcaption{display:flex;justify-content:space-between;padding:12px 6px 2px;font-size:14px;color:var(--mut)}
 .ph figcaption span:first-child{color:var(--ink)}
 .who h2{font-weight:500;font-size:clamp(32px,3.8vw,50px);letter-spacing:-.035em;line-height:1.05}
